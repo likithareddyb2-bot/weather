@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Premium Weather Forecast</title>
+    <meta name="description"
+        content="Get real-time weather updates with SkyCast - a sleek, modern weather forecast dashboard.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="#" class="logo">
+            <i data-lucide="cloud-lightning"></i>
+            SkyCast
+        </a>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Forecast</a>
+            <a href="#">Radar</a>
+            <a href="#">Settings</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <h1>Global Weather Insights</h1>
+            <p>Enter a city name to get real-time weather updates with premium precision.</p>
+
+            <div class="search-container">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" id="cityInput" class="search-input"
+                    placeholder="Search city (e.g. New York, Tokyo)...">
+                <button id="searchBtn" class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <span class="loader" id="loader"></span>
+        <div id="errorMsg" class="error-msg"></div>
+
+        <div class="weather-card" id="weatherCard">
+            <div class="city-name" id="cityName">London, UK</div>
+            <div class="weather-main">
+                <div class="temp" id="temperature">24°C</div>
+                <div class="condition" id="condition">
+                    <i data-lucide="sun"></i>
+                    <span>Sunny</span>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <i data-lucide="droplets" style="color: #38bdf8;"></i>
+                    <span class="detail-label">Humidity</span>
+                    <span class="detail-value" id="humidity">45%</span>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="wind" style="color: #94a3b8;"></i>
+                    <span class="detail-label">Wind Speed</span>
+                    <span class="detail-value" id="windSpeed">12 km/h</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SkyCast Weather. Powered by Open-Meteo API.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
